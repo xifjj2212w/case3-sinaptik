@@ -1,0 +1,788 @@
+user_id,log_files,os,versions,first_date,last_date,days,disconnect_total,traffic_limit,time_limit,other_limit,errors,top_error_tag,vpn_errors,top_vpn_error
+1000770,14,android,2026.9.9,,,0,8,2,6,0,39,Dio App Request,8820,proxy/tun: connection was refused
+1002385,11,android,2026.8.19|2026.9.9,,,0,0,0,0,0,207,Dio Retry,3213,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1003652,208,android,2026.7.16|2026.8.19,,,0,30,18,12,0,3848,Dio Retry,2936,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1003739,24,android,2026.7.16|2026.8.19|2026.9.9,,,0,28,8,20,0,879,Dio Retry,8827,"app/dns: failed to retrieve response for tkda.mossturbo.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1013367,79,android,2026.7.16|2026.8.19|2026.9.9,,,0,50,17,33,0,1851,Dio Retry,4856,proxy/tun: connection was refused
+1016168,787,android,2026.4.15|2026.5.14|2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,17,1,16,0,19537,Dio Retry,34112,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1017787,59,android,2026.7.16,,,0,0,0,0,0,7110,Dio Retry,74,proxy/tun: connection was refused
+1018458,139,android,2026.7.16|2026.8.19|2026.9.9,,,0,16,1,15,0,20865,Dio Retry,3579,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1019308,279,android,2026.7.16|2026.8.19|2026.9.9,,,0,22,1,21,0,5371,Dio Retry,273336,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1020086,140,android,2026.7.16|2026.9.9,,,0,3,0,3,0,3016,Dio Retry,5358,proxy/tun: connection was refused
+1020731,38,android,2026.7.16|2026.8.19|2026.9.9,,,0,1,1,0,0,1024,Dio Retry,2551,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1023499,399,android,2026.7.16|2026.8.19|2026.9.9,,,0,10,0,10,0,8860,Dio Retry,79661,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1024242,181,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,115,Dio Retry,24642,"app/dns: failed to retrieve response for stun.voip.blackberry.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1024926,40,android,2026.7.16,,,0,71,17,54,0,907,Dio Retry,92,proxy/tun: connection was refused
+1026218,1016,android,2026.7.16|2026.8.19|2026.9.9,,,0,602,94,508,0,11835,Dio Retry,223395,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1031328,25,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,2587,Dio Retry,1396,"app/dns: failed to retrieve response for log<n>-platform-ycru.tiktokv.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1033123,40,android,2026.7.16,,,0,13,0,13,0,2039,Dio Retry,631,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1040145,212,android,2026.7.16|2026.9.9,,,0,32,29,3,0,1849,Dio Retry,11778,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1040802,26,android,2026.7.16|2026.8.19|2026.9.9,,,0,3,3,0,0,643,Dio Retry,621,proxy/tun: connection was refused
+1043144,14,android,2026.7.16,,,0,2,0,2,0,634,Dio Retry,25,proxy/tun: connection was refused
+1043786,88,android,2026.7.16|2026.8.19|2026.9.9,,,0,27,4,23,0,1061,Dio Retry,17000,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1045947,29,android,2026.7.16,,,0,9,8,1,0,82,Dio Retry,38,proxy/tun: connection was refused
+1047401,106,android,2026.7.16|2026.8.19|2026.9.9,,,0,3,3,0,0,411,Dio Retry,72268,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.quad<n>.net/dns-query"": io: read/write on closed pipe"
+1050580,51,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,335,Dio Retry,299,proxy/tun: connection was refused
+1051623,60,android,2026.7.16|2026.9.9,,,0,15,12,2,1,20769,Dio Retry,204,proxy/tun: connection was refused
+1053038,35,android,2026.7.16|2026.8.19|2026.9.9,,,0,1,1,0,0,129,Dio Retry,1507,proxy/tun: connection was refused
+1061059,222,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,2619,Dio Retry,3305,proxy/tun: connection was refused
+1061351,33,android,2026.7.16,,,0,9,5,4,0,529,Dio Retry,1000,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1062375,39,android,2026.7.16,,,0,7,0,7,0,217,Dio Retry,19,proxy/tun: connection was refused
+1062781,10,android,2026.9.9,,,0,0,0,0,0,252,Dio Retry,11,proxy/tun: connection was refused
+1064812,21,android,2026.7.16|2026.9.9,,,0,1,0,1,0,93,Dio Retry,3585,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1064988,86,android,2026.7.16|2026.8.19|2026.9.9,,,0,2,0,2,0,47,Dio Retry,11166,"app/dns: failed to retrieve response for graph.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1065029,20,android,2026.7.16|2026.9.9,,,0,5,4,1,0,857,Dio Retry,14808,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1069893,32,android,2026.7.16,,,0,12,4,8,0,767,Dio Retry,409,proxy/tun: connection was refused
+1074569,14,android,2026.7.16,,,0,1,0,1,0,400,Dio Retry,6,proxy/tun: connection was refused
+1076138,25,android,2026.7.16|2026.8.19|2026.9.9,,,0,5,3,2,0,598,Dio Retry,447,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1080438,8,windows,2026.9.9,,,0,0,0,0,0,19,Main,0,
+1080774,11,android,2026.7.16|2026.8.19|2026.9.9,,,0,4,1,3,0,106,Dio Retry,83,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1083739,1997,android,2026.4.15|2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,5605,Dio Retry,9783,proxy/tun: connection was refused
+1084191,77,android,2026.6.11|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,15,0,15,0,5182,Dio Retry,14208,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1090580,17,android,2026.7.16|2026.9.9,,,0,0,0,0,0,47,Dio Retry,0,
+1092562,245,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,1,1,0,0,867,Dio Retry,9886,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1092729,12,android,2026.7.16|2026.9.9,,,0,12,5,7,0,6803,Dio Retry,5215,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1094373,179,android,2026.7.16|2026.9.9,,,0,0,0,0,0,421,Dio Retry,94,proxy/tun: connection was refused
+110935,35,ios,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,121,Dio App Request,23778,proxy/tun: connection was refused
+1111983,1,android,2026.7.16,,,0,2,0,2,0,55,Dio Retry,28,proxy/tun: connection was refused
+1113575,45,android,2026.7.16|2026.8.19|2026.9.9,,,0,4,3,1,0,2651,Dio Retry,3258,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1118560,4,macOs,2026.7.16,,,0,2,1,0,1,2743,Dio App Request,156,proxy/tun: connection was refused
+1124009,63,android,2026.7.16|2026.8.19|2026.9.9,,,0,17,11,6,0,628,Dio Retry,13234,"app/dns: failed to retrieve response for gameops-giftcode.bravestars.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1125123,16,android,2026.7.16|2026.9.9,,,0,2,2,0,0,219,Dio Retry,1,proxy/tun: connection was refused
+1125927,26,android,2026.5.14|2026.6.3|2026.7.16|2026.8.19|2026.9.9,,,0,23,4,19,0,390,WebSocketService,9394,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1134640,54,android,2026.7.16,,,0,34,3,31,0,4193,Dio Retry,44,proxy/tun: connection was refused
+1139700,51,android,2026.7.16|2026.8.19|2026.9.9,,,0,19,6,13,0,277,Dio Retry,4905,"app/dns: failed to retrieve response for rec-honor-usa.eeyeful.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1140743,70,android,2026.7.16|2026.8.19|2026.9.9,,,0,33,17,16,0,2311,Dio Retry,24178,"app/dns: failed to retrieve response for mobile.pipe.aria.microsoft.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1147882,36,android,2026.7.16|2026.9.9,,,0,51,5,46,0,4392,Dio Retry,1299,proxy/tun: connection was refused
+1149586,61,android,2026.7.16|2026.8.19|2026.9.9,,,0,49,12,37,0,4287,Dio Retry,45227,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1152308,3,android,2026.7.16|2026.9.9,,,0,0,0,0,0,363,Dio Retry,0,
+1155525,37,android,2026.7.16|2026.8.19|2026.9.9,,,0,1,0,0,1,1185,Dio Retry,8617,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1166563,11,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,35,Dio Retry,450,"app/dns: failed to retrieve response for mqtt-mini.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1168450,93,android,2026.7.16|2026.8.19|2026.9.9,,,0,45,35,10,0,9739,Dio Retry,63142,"app/dns: failed to retrieve response for log<n>-normal-alisg.tiktokv.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1168973,3,android,2026.9.9,,,0,0,0,0,0,7,Dio Retry,3570,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1172234,977,android,2025.07.01|2025.08.07|2025.09.04|2025.10.30|2025.11.20|2025.12.25|2026.2.27|2026.3.10|2026.4.14|2026.4.15|2026.4.7|2026.5.14|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,171,20,151,0,17466,Dio Retry,67130,"app/dns: failed to retrieve response for s.youtube.com. > Post ""https://dns.google/dns-query"": EOF"
+1176438,9,android,2026.7.16|2026.8.19|2026.9.9,,,0,2,2,0,0,2294,Dio Retry,628,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1179842,177,android,2026.2.27|2026.3.10|2026.4.29|2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,1603,Dio Retry,20771,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1180621,30,android,2026.7.16|2026.8.19|2026.9.9,,,0,44,34,10,0,2079,Dio Retry,24943,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1182262,82,android,2026.7.16|2026.8.19|2026.9.9,,,0,3,1,2,0,291,Dio Retry,2299,proxy/tun: connection was refused
+1190339,17,android,2026.9.9,,,0,0,0,0,0,329,Dio Retry,22792,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+119062,889,android,2025.12.12|2025.12.25|2025.12.4|2026.1.22|2026.2.13|2026.2.27|2026.3.10|2026.4.14|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,9,2,7,0,3764,WebSocketService,34058,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1197236,58,android,2026.7.16|2026.8.19|2026.9.9,,,0,20,2,18,0,1074,Dio Retry,2829,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1200265,9,android,2026.7.16|2026.8.19,,,0,0,0,0,0,333,Dio Retry,930,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1201042,38,android,2026.7.16|2026.9.9,,,0,29,5,24,0,1414,Dio Retry,1091,proxy/tun: connection was refused
+1201488,60,android,2026.7.16|2026.8.19|2026.9.9,,,0,33,6,27,0,2438,Dio Retry,7762,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1202755,8,android,2026.7.16|2026.8.19|2026.9.9,,,0,2,0,2,0,177,Dio Retry,560,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1206275,37,android,2026.7.16|2026.9.9,,,0,7,2,5,0,1726,Dio Retry,199,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1211497,109,android,2026.9.9,,,0,0,0,0,0,851,Dio Retry,5041,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.quad<n>.net/dns-query"": io: read/write on closed pipe"
+1213158,140,android,2026.7.16,,,0,1,1,0,0,133,Dio Retry,446,proxy/tun: connection reset by peer
+1214412,37,android,2026.7.16|2026.8.19|2026.9.9,,,0,29,12,17,0,3721,Dio Retry,11861,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1219296,185,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,5802,Dio Retry,8494,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1219578,50,windows,2026.9.9,,,0,0,0,0,0,103,Main,0,
+1220199,61,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,503,Dio Retry,538,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1222576,111,android,2026.7.16,,,0,6,2,4,0,2047,Dio Retry,24,proxy/tun: connection was refused
+1224116,76,android,2026.7.16|2026.8.19|2026.9.9,,,0,67,3,64,0,20685,Dio Retry,77994,"app/dns: failed to retrieve response for g.mergerestyle.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1231906,1,android,2026.9.9,,,0,0,0,0,0,2,Main,0,
+1235325,56,android,2026.7.16,,,0,6,0,6,0,1951,Dio Retry,12,proxy/tun: connection was refused
+1239126,70,android,2026.7.16,,,0,5,0,5,0,77,Dio Retry,5,proxy/tun: connection was refused
+1239276,41,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,1290,Dio Retry,28,proxy/tun: connection was refused
+1240679,33,android,2026.7.16|2026.8.19|2026.9.9,,,0,3,3,0,0,591,Dio Retry,818,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1245556,38,android,2026.7.16,,,0,4,1,3,0,1029,Dio Retry,184,proxy/tun: connection was refused
+1247635,47,android,2026.7.16|2026.8.19|2026.9.9,,,0,5,2,3,0,781,Dio Retry,827,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1248983,15,macOs,2026.7.16|2026.8.19|2026.9.9,,,0,4,2,0,2,2357,Dio App Request,4675,proxy/tun: connection was refused
+1250292,52,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,40,Dio Retry,5404,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1251637,41,android,2026.7.16,,,0,10,8,2,0,2929,Dio Retry,194,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1252591,23,android,2026.7.16|2026.8.19|2026.9.9,,,0,14,5,9,0,187,Dio Retry,6308,proxy/tun: connection was refused
+1255108,68,android,2026.7.16,,,0,44,6,38,0,254,Dio Retry,522,proxy/tun: connection was refused
+1256087,197,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,1,0,0,1,1011,Dio Retry,4831,proxy/tun: connection was refused
+1256733,52,android,2026.5.14|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,6,6,0,0,635,Dio Retry,190,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1258904,24,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,447,Dio Retry,28,proxy/tun: connection was refused
+1261001,6,android,2026.9.9,,,0,4,3,1,0,144,Dio Retry,2030,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1263942,80,android,2026.7.16|2026.8.19|2026.9.9,,,0,12,5,7,0,4813,Dio Retry,58,proxy/tun: connection was refused
+1265485,39,android,2026.5.14|2026.7.16|2026.8.19|2026.9.9,,,0,10,6,4,0,970,Dio Retry,4456,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1265564,43,android,2026.7.16|2026.9.9,,,0,4,0,4,0,176,Dio Retry,2579,proxy/tun: connection was refused
+1268634,86,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,15693,Dio Retry,20514,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+1275873,31,android,2026.9.9,,,0,0,0,0,0,258,Dio Retry,1414,proxy/tun: connection was refused
+1281517,231,android,2026.5.14|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,185,Dio App Request,3077,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1285410,14,android,2026.7.16|2026.9.9,,,0,0,0,0,0,33,Main,0,
+1289634,23,android,2026.7.16|2026.8.19|2026.9.9,,,0,2,0,2,0,72,Dio Retry,6293,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1289982,16,android,2026.7.16|2026.8.19|2026.9.9,,,0,38,6,32,0,858,WebSocketClient,1487,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1292305,15,android,2026.7.16|2026.8.19|2026.9.9,,,0,1,0,1,0,111,Dio Retry,5483,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1296376,57,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,16,5,11,0,1478,Dio Retry,1776,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1299532,18,android,2026.7.16|2026.9.9,,,0,11,0,11,0,231,Dio Retry,110,proxy/tun: connection was refused
+1300932,48,android,2026.7.16|2026.8.19|2026.9.9,,,0,21,0,21,0,1694,Dio Retry,2175,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1305117,28,android,2026.7.16,,,0,0,0,0,0,317,Dio Retry,526,proxy/tun: connection was refused
+1305355,187,android,2026.6.11|2026.6.25|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,14,3,11,0,1171,Dio Retry,51548,"app/dns: failed to retrieve response for trs-drru.push.hihonorcloud.com. > Post ""https://dns.quad<n>.net/dns-query"": io: read/write on closed pipe"
+1306020,36,android,2026.7.16|2026.9.9,,,0,0,0,0,0,95,Dio Retry,4071,"app/dns: failed to retrieve response for www.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1307319,52,android,2026.7.16|2026.8.19|2026.9.9,,,0,7,0,7,0,1362,Dio Retry,32104,"app/dns: failed to retrieve response for api.whatsapp.net. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1316233,49,android,2026.7.16|2026.8.19|2026.9.9,,,0,6,3,3,0,4481,Dio Retry,79297,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1316476,58,android,2026.7.16|2026.9.9,,,0,0,0,0,0,3310,Dio Retry,3480,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1317954,73,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,179,Dio Retry,539,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1318022,3,android,2026.7.16,,,0,0,0,0,0,157,Dio Retry,0,
+1320548,27,android,2026.7.16|2026.8.19|2026.9.9,,,0,17,7,10,0,7876,Dio Retry,7250,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1321585,7,android,2026.7.16|2026.8.19|2026.9.9,,,0,2,2,0,0,128,Dio Retry,0,
+1324536,4,android,2026.7.16|2026.9.9,,,0,1,0,1,0,826,Dio Retry,1218,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1324547,10,android,2026.7.16|2026.9.9,,,0,1,0,1,0,1601,Dio Retry,328,proxy/tun: connection was refused
+1326943,28,android,2026.7.16|2026.9.9,,,0,7,6,1,0,130,Dio Retry,2716,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1329367,185,android,2026.7.16|2026.8.19|2026.9.9,,,0,1,0,0,1,2035,Dio Retry,27229,proxy/tun: connection was refused
+1331444,38,android,2026.7.16|2026.8.19|2026.9.9,,,0,31,29,2,0,3021,Dio Retry,36468,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1331783,119,android,2025.07.01|2025.08.07|2025.09.04|2025.11.20|2025.12.12|2025.12.25|2025.12.4|2026.1.22|2026.2.13|2026.2.27|2026.3.10|2026.4.7|2026.7.16|2026.8.19|2026.9.9,,,0,11,1,10,0,3143,Dio Retry,22447,"app/dns: failed to retrieve response for api.widgetable.net. > Post ""https://dns.google/dns-query"": context canceled"
+1335401,64,android,2026.8.19|2026.9.9,,,0,0,0,0,0,508,Dio Retry,7846,"app/dns: failed to retrieve response for mozilla.cloudflare-dns.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1346912,5,android,2026.8.19|2026.9.9,,,0,0,0,0,0,9,Dio App Request,233,"app/dns: failed to retrieve response for connectivitycheck.gstatic.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1358410,81,android,2026.8.19|2026.9.9,,,0,40,1,39,0,1561,Dio Retry,32561,"app/dns: failed to retrieve response for log<n>-normal-sg.capcutapi.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1361344,13,android,2026.8.19|2026.9.9,,,0,1,1,0,0,333,Dio Retry,3947,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1385676,124,android,2026.8.19|2026.9.9,,,0,3,2,1,0,1513,Dio Retry,7167,"app/dns: failed to retrieve response for graph.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1392739,6,android,2026.9.9,,,0,0,0,0,0,26,Dio App Request,1482,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1396173,24,android,2026.7.16|2026.8.19|2026.9.9,,,0,7,0,7,0,963,Dio Retry,1709,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1400979,29,android,2026.8.19|2026.9.9,,,0,1,0,1,0,7237,Dio Retry,35760,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1403110,29,android,2026.7.16|2026.8.19|2026.9.9,,,0,6,2,4,0,58,Dio Retry,6164,"app/dns: failed to retrieve response for dns.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1404139,100,android,2026.7.16|2026.9.9,,,0,3,1,2,0,317,Dio Retry,8166,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1409004,15,android,2026.8.19|2026.9.9,,,0,15,7,8,0,1670,Dio Retry,10656,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1410532,26,android,2026.8.19|2026.9.9,,,0,4,2,2,0,788,Dio Retry,571,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1410840,9,android,2026.8.19,,,0,0,0,0,0,1433,Dio Retry,605,proxy/tun: connection was refused
+1415301,4,android,2026.8.19,,,0,0,0,0,0,28,Dio Retry,4226,proxy/tun: connection was refused
+1415993,4,android,2026.7.16|2026.8.19|2026.9.9,,,0,4,2,2,0,3131,Dio Retry,5686,"app/dns: failed to retrieve response for stun.voip.blackberry.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1416913,4,android,2026.8.19|2026.9.9,,,0,0,0,0,0,4,WebSocketClient,1,proxy/tun: connection was refused
+1417689,12,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,80,Dio Retry,1240,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1422537,95,android,2026.8.19|2026.9.9,,,0,1,0,1,0,770,Dio Retry,72086,"app/dns: failed to retrieve response for wss.hiwaifu.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+142296,41,android,2026.9.9,,,0,50,4,46,0,1111,Dio App Request,10096,"app/dns: failed to retrieve response for hw.restlbs.map.wechatos.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1423452,21,android,2026.8.19|2026.9.9,,,0,5,0,5,0,1538,Dio Retry,1605,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1426671,62,android,2026.8.19,,,0,22,1,21,0,1085,Dio Retry,9431,"app/dns: failed to retrieve response for data-ingestion.flowgpt.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1428644,14,android,2026.8.19|2026.9.9,,,0,2,0,2,0,890,Dio Retry,98094,"app/dns: failed to retrieve response for eventsv<n>balanced.malpagames.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1429767,75,android,2026.8.19|2026.9.9,,,0,28,7,21,0,4749,Dio Retry,57109,"app/dns: failed to retrieve response for <n>.pool.ntp.org. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1431993,293,android,2026.7.16|2026.8.19|2026.9.9,,,0,2,1,1,0,414,Dio App Request,8682,proxy/tun: connection was refused
+1432964,27,android,2026.7.16|2026.8.19|2026.9.9,,,0,10,8,2,0,1410,Dio Retry,3618,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1433691,54,android,2026.8.19,,,0,2,0,2,0,290,Dio Retry,8075,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1439585,14,android,2026.8.19|2026.9.9,,,0,2,0,2,0,32,Dio Retry,894,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1440007,17,android,2026.8.19|2026.9.9,,,0,0,0,0,0,181,Dio Retry,15040,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1441614,32,android,2026.8.19|2026.9.9,,,0,1,1,0,0,374,Dio Retry,7730,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1442285,39,android,2026.8.19|2026.9.9,,,0,6,2,4,0,9450,Dio Retry,96863,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1444751,13,android,2026.8.19,,,0,2,0,2,0,100,Dio Retry,480,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1448206,30,android,2026.7.16|2026.9.9,,,0,23,19,4,0,1225,Dio Retry,16260,"app/dns: failed to retrieve response for mobile.events.data.microsoft.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1452022,9,android,2026.8.19,,,0,1,0,1,0,222,Dio Retry,8885,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1452551,26,android,2026.8.19,,,0,2,0,2,0,793,Dio Retry,5647,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": io: read/write on closed pipe"
+1453168,46,android,2026.8.19|2026.9.9,,,0,18,4,14,0,387,Dio Retry,10086,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1453595,30,android,2026.8.19,,,0,25,9,16,0,204,Dio Retry,7131,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1453948,41,android,2026.8.19|2026.9.9,,,0,5,0,5,0,563,Dio Retry,4992,"app/dns: failed to retrieve response for rpc.tapjoy.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1454497,23,android,2026.8.19,,,0,12,7,5,0,936,Dio Retry,12019,"app/dns: failed to retrieve response for log<n>-normal-alisg.tiktokv.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1454577,29,android,2026.7.16|2026.8.19|2026.9.9,,,0,8,3,4,1,1860,Dio Retry,11637,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1454942,16,android,2026.9.9,,,0,6,4,2,0,87,Dio Retry,6205,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1462292,12,android,2026.8.19|2026.9.9,,,0,0,0,0,0,9,Dio App Request,13,proxy/tun: connection was refused
+1468443,44,android,2026.7.16|2026.9.9,,,0,6,1,5,0,1102,Dio Retry,998,"app/dns: failed to retrieve response for api.zynga.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1469037,9,android,2026.8.19|2026.9.9,,,0,1,0,1,0,915,Dio Retry,9655,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1471064,116,android,2026.7.16|2026.8.19|2026.9.9,,,0,1,1,0,0,584,Dio Retry,18129,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1475673,5,android,2026.8.19|2026.9.9,,,0,1,0,1,0,168,Dio Retry,60,proxy/tun: connection was refused
+1481469,27,android,2026.8.19|2026.9.9,,,0,9,2,7,0,1655,Dio Retry,4706,"app/dns: failed to retrieve response for trs-drru.push.hihonorcloud.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1483013,36,android,2026.8.19,,,0,8,4,4,0,200,Dio Retry,6139,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1483356,59,android,2026.8.19,,,0,37,6,31,0,5031,Dio Retry,26110,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1484405,12,android,2026.8.19|2026.9.9,,,0,3,0,3,0,3905,Dio Retry,409,proxy/tun: connection was refused
+1485146,38,android,2026.8.19|2026.9.9,,,0,3,2,1,0,159,Dio Retry,1932,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1485674,108,android,2026.8.19|2026.9.9,,,0,59,9,50,0,6955,Dio Retry,17853,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1486420,241,android,2026.8.19,,,0,0,0,0,0,188,Dio Retry,8702,"app/dns: failed to retrieve response for aws.api.snapchat.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1487499,26,android,2026.8.19|2026.9.9,,,0,19,2,17,0,2131,Dio Retry,10907,"app/dns: failed to retrieve response for api.pipster.win. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1488281,33,android,2026.7.16,,,0,19,5,14,0,2739,Dio Retry,38,proxy/tun: connection was refused
+1488285,33,android,2026.8.19|2026.9.9,,,0,0,0,0,0,345,Dio Retry,2585,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1488599,18,android,2026.8.19|2026.9.9,,,0,6,2,4,0,802,Dio Retry,11787,"app/dns: failed to retrieve response for b-cdn.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1492870,21,android,2026.8.19|2026.9.9,,,0,0,0,0,0,131,Dio Retry,6092,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1493642,915,android,2026.8.19|2026.9.9,,,0,26,9,17,0,20646,Dio Retry,154792,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1494118,13,android,2026.8.19|2026.9.9,,,0,8,2,6,0,2196,Dio Retry,1152,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+149515,78,ios,2026.4.29|2026.6.11|2026.6.3|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,244,Dio Retry,134147,[<n>] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)
+1495462,22,android,2026.7.16|2026.8.19|2026.9.9,,,0,9,8,1,0,3283,Dio Retry,188,"app/dns: failed to retrieve response for dns.nullsproxy.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1498383,25,android,2026.8.19|2026.9.9,,,0,1,1,0,0,505,WebSocketClient,23176,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1499500,10,android,2026.8.19|2026.9.9,,,0,5,2,3,0,882,Dio Retry,4335,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1501327,35,android,2026.8.19|2026.9.9,,,0,35,16,19,0,1811,Dio Retry,24829,"app/dns: failed to retrieve response for api.pipster.win. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1503319,74,android,2026.8.19|2026.9.9,,,0,13,7,6,0,3876,Dio Retry,218,proxy/tun: connection was refused
+1503703,13,android,2026.8.19|2026.9.9,,,0,4,0,4,0,2308,Dio Retry,48,proxy/tun: connection was refused
+1504456,24,android,2026.8.19|2026.9.9,,,0,20,14,6,0,3444,Dio Retry,6228,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1506568,20,android,2026.8.19|2026.9.9,,,0,9,0,9,0,174,Dio Retry,15033,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1508138,88,android,2026.8.19|2026.9.9,,,0,19,2,17,0,122,Dio App Request,2712,"app/dns: failed to retrieve response for rec-honor-usa.eeyeful.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1508810,45,android,2026.8.19|2026.9.9,,,0,58,52,6,0,88,Dio Retry,13585,"app/dns: failed to retrieve response for icosa-sg.coloros.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1511153,13,android,2026.8.19|2026.9.9,,,0,3,3,0,0,330,Dio Retry,1659,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1511761,27,android,2026.8.19,,,0,1,0,0,1,312,Dio Retry,43533,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+1514740,1117,android,2026.8.19|2026.9.9,,,0,270,4,266,0,2025,Dio Retry,257640,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1514827,10,android,2026.8.19|2026.9.9,,,0,0,0,0,0,304,Dio Retry,772,"app/dns: failed to retrieve response for beacons<n>.gvt<n>.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1515033,8,android,2026.8.19|2026.9.9,,,0,0,0,0,0,30,Dio Retry,34,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1515130,124,android,2026.8.19,,,0,2,2,0,0,326,Dio Retry,35478,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1515972,8,android,2026.8.19|2026.9.9,,,0,9,0,9,0,13,Dio App Request,723,proxy/tun: connection was refused
+1520066,13,windows,2026.9.9,,,0,0,0,0,0,16,Dio App Request,1007,"app/dns: failed to retrieve response for client.wns.windows.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1520840,31,android,2026.8.19|2026.9.9,,,0,38,2,36,0,976,Dio Retry,55104,"app/dns: failed to retrieve response for trs-drru.push.hihonorcloud.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1522017,83,android,2026.8.19|2026.9.9,,,0,1,0,1,0,315,Dio Retry,11842,"app/dns: failed to retrieve response for mqtt-mini.facebook.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1523005,70,android,2026.8.19,,,0,0,0,0,0,4292,Dio Retry,8296,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1523828,4,android,2026.8.19,,,0,0,0,0,0,34,Dio Retry,1,"app/dns: failed to retrieve response for api.gboxlab.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1526495,25,android,2026.7.16|2026.8.19|2026.9.9,,,0,6,3,3,0,1803,Dio Retry,7245,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1529886,11,android,2026.8.19|2026.9.9,,,0,0,0,0,0,60,Dio Retry,936,"app/dns: failed to retrieve response for authentication-service-api-prod.authentication-service.shared-services.us-east-<n>.general.prod.wildlife.io. > Post ""ht"
+1530659,10,android,2026.7.16|2026.9.9,,,0,1,1,0,0,1285,Dio Retry,509,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1530701,21,android,2026.8.19|2026.9.9,,,0,33,4,29,0,5396,Dio Retry,2532,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1530858,19,android,2026.8.19|2026.9.9,,,0,28,18,10,0,1293,Dio Retry,3037,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1531444,23,android,2026.8.19,,,0,7,2,5,0,6017,Dio Retry,142344,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1532175,72,android,2026.8.19|2026.9.9,,,0,1,1,0,0,1557,Dio Retry,1159,proxy/tun: connection was refused
+1537259,15,android,2026.8.19|2026.9.9,,,0,9,3,6,0,2159,Dio Retry,23006,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1537282,17,android,2026.7.16|2026.9.9,,,0,7,0,7,0,1371,Dio Retry,597,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1542198,19,android,2026.7.16|2026.8.19|2026.9.9,,,0,39,4,35,0,3163,Dio Retry,15884,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1544225,50,android,2026.8.19|2026.9.9,,,0,19,2,17,0,634,Dio Retry,2525,"app/dns: failed to retrieve response for rec-honor-usa.eeyeful.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1545451,37,android,2026.8.19|2026.9.9,,,0,10,0,10,0,1307,Dio Retry,1842,proxy/tun: connection was refused
+1545883,34,android,2026.8.19|2026.9.9,,,0,2,1,1,0,240,Dio Retry,12241,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1548200,151,android,2026.8.19|2026.9.9,,,0,0,0,0,0,826,Dio Retry,13068,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1554071,135,android,2026.7.16|2026.8.19|2026.9.9,,,0,5,2,3,0,2728,Dio Retry,23545,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1555988,17,android,2026.7.16,,,0,4,0,4,0,5888,Dio Retry,6,proxy/tun: connection was refused
+1556637,21,android,2026.9.9,,,0,6,2,4,0,147,Dio Retry,17772,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1559106,33,android,2026.8.19|2026.9.9,,,0,2,1,1,0,523,Dio Retry,30290,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1560480,30,android,2026.9.9,,,0,1,0,0,1,796,Dio Retry,39366,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+1567258,95,android,2026.8.19|2026.9.9,,,0,9,6,3,0,748,Dio Retry,157054,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1567879,460,android,2026.8.19|2026.9.9,,,0,0,0,0,0,416,Dio Retry,6695,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1574557,7,android,2026.9.9,,,0,0,0,0,0,13,Dio App Request,4524,"app/dns: failed to retrieve response for trs-drru.push.hihonorcloud.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1579804,19,android,2026.8.19,,,0,4,1,3,0,294,Dio Retry,1956,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1584809,23,android,2026.8.19|2026.9.9,,,0,1,1,0,0,423,Dio Retry,11596,"app/dns: failed to retrieve response for g-fallback.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1585932,54,android,2026.8.19|2026.9.9,,,0,0,0,0,0,187,Dio Retry,724,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1586063,24,android,2026.8.19|2026.9.9,,,0,7,3,4,0,2326,Dio Retry,10995,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1586440,555,windows,2025.11.20|2026.2.27|2026.3.10|2026.4.13|2026.7.7|2026.9.9,,,0,33,13,20,0,10984,Dio Pulling,4570,proxy/tun: operation timed out
+1596984,85,android,2026.8.19|2026.9.9,,,0,32,8,24,0,1562,Dio Retry,30305,"app/dns: failed to retrieve response for beacons<n>.gvt<n>.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1597845,22,android,2026.8.19,,,0,7,0,7,0,5097,Dio Retry,147474,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1600085,22,android,2026.9.9,,,0,0,0,0,0,44,Dio Retry,95322,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1602347,14,android,2026.9.9,,,0,1,0,1,0,88,Dio Retry,1253,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1603404,39,android,2026.9.9,,,0,1,0,1,0,458,Dio Retry,509,proxy/tun: connection was refused
+1603835,3,android,2026.9.9,,,0,0,0,0,0,17,Dio Retry,270,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1605235,57,android,2026.9.9,,,0,0,0,0,0,291,Dio Retry,2720,"app/dns: failed to retrieve response for mobile.events.data.microsoft.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1606368,108,android,2026.9.9,,,0,6,2,4,0,534,Dio Retry,183265,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1610913,53,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,60,34,26,0,17586,Dio Retry,15257,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1611180,76,android,2026.9.9,,,0,3,3,0,0,1084,Dio Retry,27404,proxy/tun: connection was refused
+1612324,22,android,2026.9.9,,,0,10,5,5,0,2069,Dio Retry,2643,"app/dns: failed to retrieve response for api.pipster.win. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1614609,16,android,2026.9.9,,,0,9,0,9,0,109,Dio Retry,1687,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1616136,64,android,2026.9.9,,,0,0,0,0,0,50,Dio App Request,6330,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1616288,21,android,2026.9.9,,,0,7,4,3,0,12,RemoteConfig,993,"app/dns: failed to retrieve response for redirector.googlevideo.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1618624,9,android,2026.9.9,,,0,2,1,1,0,216,Dio Retry,898,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1618679,17,android,2026.9.9,,,0,8,3,5,0,1176,Dio Retry,62139,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1619497,55,android,2026.2.27|2026.4.14|2026.9.9,,,0,28,25,3,0,3107,Dio Retry,11384,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1620438,11,android,2026.9.9,,,0,2,0,2,0,282,Dio Retry,267,"app/dns: failed to retrieve response for push-rtmp-f<n>-tt<n>.fcdn.us.tiktokv.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1620664,3,androidTv,2026.9.9,,,0,0,0,0,0,26,Dio Retry,2909,"app/dns: failed to retrieve response for connectivitycheck.gstatic.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1622048,4,android,2026.9.9,,,0,0,0,0,0,195,Dio Retry,28,proxy/tun: connection was refused
+1624714,16,android,2026.5.14|2026.8.19,,,0,2,0,2,0,277,Dio Retry,19714,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1624771,47,android,2026.9.9,,,0,1,0,1,0,229,Dio Retry,9807,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1625696,4,android,2026.9.9,,,0,0,0,0,0,57,Dio Retry,35,proxy/tun: connection was refused
+1626906,60,android,2026.9.9,,,0,16,9,7,0,785,Dio Retry,43656,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1627776,317,android,2026.7.16|2026.8.19,,,0,200,32,168,0,5270,Dio Retry,174852,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1628072,115,android,2026.9.9,,,0,5,2,3,0,422,Dio Retry,17282,"app/dns: failed to retrieve response for g-fallback.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+162861,93,android,2025.12.25|2026.1.22|2026.2.13|2026.2.27|2026.3.10|2026.4.14|2026.4.15|2026.4.7|2026.5.14|2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,13,6,7,0,2810,Dio Retry,557,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1630073,83,android,2026.9.9,,,0,1,0,1,0,806,Dio Retry,32308,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1630076,7,android,2026.9.9,,,0,0,0,0,0,29,Dio Retry,901,"app/dns: failed to retrieve response for i<n>.wp.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1632224,16,android,2026.9.9,,,0,5,0,5,0,513,Dio Retry,5632,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1636563,8,android,2026.9.9,,,0,0,0,0,0,21,Dio Retry,2287,proxy/tun: connection was refused
+1637739,57,android,2026.9.9,,,0,22,2,20,0,1554,Dio Retry,128271,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1640112,4,android,2026.9.9,,,0,1,0,1,0,564,Dio Retry,1178,proxy/tun: connection reset by peer
+1641695,2,android,2026.8.19|2026.9.9,,,0,1,0,1,0,164,Dio Retry,2,"app/dns: failed to retrieve response for socks.imolive<n>.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1642975,35,android,2026.9.9,,,0,7,7,0,0,2178,Dio Retry,2806,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1647930,48,android,2026.9.9,,,0,2,0,2,0,547,Dio Retry,20304,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1648902,4,android,2026.9.9,,,0,0,0,0,0,539,Dio Retry,32702,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1650367,22,android,2026.9.9,,,0,2,2,0,0,215,Dio Retry,1148,"app/dns: failed to retrieve response for socks.like.video. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1651491,37,android,2026.9.9,,,0,21,11,10,0,1406,Dio Retry,52129,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1653140,24,android,2026.9.9,,,0,9,0,9,0,780,Dio Retry,2718,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1654394,3,android,2026.9.9,,,0,0,0,0,0,0,,157,"app/dns: failed to retrieve response for a<n>.r.akamai.net. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1654521,34,android,2026.9.9,,,0,9,2,7,0,307,Dio Retry,1463,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1654630,29,android,2026.9.9,,,0,0,0,0,0,232,Dio Retry,4249,proxy/tun: connection was refused
+1655398,27,android,2026.9.9,,,0,0,0,0,0,676,Dio Retry,18533,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+1656665,9,android,2026.9.9,,,0,0,0,0,0,42,Dio Retry,4521,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1658623,12,windows,2026.9.9,,,0,0,0,0,0,14,Main,0,
+1660053,4,android,2026.9.9,,,0,1,1,0,0,30,Dio Retry,2,"app/dns: failed to retrieve response for www.fhvjxun.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1660550,1,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1662480,34,android,2026.9.9,,,0,9,7,2,0,349,Dio Retry,19962,"app/dns: failed to retrieve response for app-measurement.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1663199,2,android,2026.9.9,,,0,0,0,0,0,50,Dio Retry,96,"app/dns: failed to retrieve response for cdnws.api.huya.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1665631,3,android,2026.9.9,,,0,2,2,0,0,15,Dio App Request,134,"app/dns: failed to retrieve response for sp-<n>f<n>ea<n>.honzik.avcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1666571,6,android,2026.9.9,,,0,3,1,2,0,8,Dio App Request,377,"app/dns: failed to retrieve response for <n>.pool.ntp.org. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1667267,20,android,2026.9.9,,,0,4,2,2,0,440,Dio Retry,3493,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1667350,16,android,2026.9.9,,,0,5,4,1,0,358,Dio Retry,246,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1667417,2,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,99,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1668155,10,android,2026.9.9,,,0,2,0,2,0,311,Dio Retry,23877,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1668995,60,android,2026.9.9,,,0,1,1,0,0,649,Dio Retry,29571,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1670282,1,android,2026.9.9,,,0,0,0,0,0,0,,119,"app/dns: failed to retrieve response for api<n>-normal-c-alisg.tiktokv.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1670322,29,android,2026.9.9,,,0,0,0,0,0,44,Dio Retry,34423,"app/dns: failed to retrieve response for cdnws.api.huya.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1670571,11,android,2026.9.9,,,0,1,1,0,0,516,Dio Retry,2676,"app/dns: failed to retrieve response for api.pipster.win. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1671306,24,android,2026.9.9,,,0,35,2,33,0,5343,Dio Retry,26744,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1671798,13,android,2026.9.9,,,0,0,0,0,0,118,Dio Retry,936,"app/dns: failed to retrieve response for ipxqvs.launches.appsflyersdk.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1671862,33,android,2026.9.9,,,0,4,0,4,0,1466,Dio Retry,1022,proxy/tun: connection was refused
+1672791,19,android,2026.9.9,,,0,0,0,0,0,78,Dio Retry,32,proxy/tun: connection was refused
+1673755,16,android,2026.5.14|2026.9.9,,,0,0,0,0,0,95,Dio Retry,0,
+1674649,3,android,2026.9.9,,,0,14,9,5,0,945,Dio Retry,3366,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1675154,22,android,2026.9.9,,,0,1,1,0,0,304,Dio Retry,71,proxy/tun: connection was refused
+1675437,24,android,2026.9.9,,,0,18,6,12,0,925,Dio Retry,7112,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1676490,38,android,2026.9.9,,,0,0,0,0,0,301,Dio Retry,5641,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1676985,69,android,2026.9.9,,,0,6,0,6,0,86,WebSocketClient,1303,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1677298,9,macOs,2026.9.9,,,0,8,1,7,0,1673,Dio App Request,84539,"app/dns: failed to retrieve response for beacons<n>.gvt<n>.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1677612,2,android,2026.9.9,,,0,0,0,0,0,4,Dio Retry,112,"app/dns: failed to retrieve response for tadata.afafb.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1678413,4,android,2026.9.9,,,0,0,0,0,0,130,Dio Retry,310,"app/dns: failed to retrieve response for ipxqvs.launches.appsflyersdk.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1678446,28,android,2026.9.9,,,0,11,4,7,0,186,Dio Retry,14605,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1679033,113,android,2026.7.16|2026.9.9,,,0,22,8,13,1,5062,Dio Retry,31407,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1679256,5,android,2026.9.9,,,0,4,0,4,0,1168,Dio Retry,12289,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1679461,15,android,2026.9.9,,,0,2,0,2,0,43,Dio Retry,606,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1681509,34,android,2026.8.19|2026.9.9,,,0,0,0,0,0,347,Dio Retry,24888,"app/dns: failed to retrieve response for mediation.goog. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1683562,3,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1684711,17,android,2026.8.19|2026.9.9,,,0,4,0,4,0,1435,Dio Retry,23303,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1684939,25,android,2026.9.9,,,0,0,0,0,0,38,Dio Retry,120026,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1685348,7,android,2026.9.9,,,0,0,0,0,0,249,Dio Retry,2606,"app/dns: failed to retrieve response for launcher.shalltry.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1685995,19,android,2026.9.9,,,0,0,0,0,0,260,Main,683,"app/dns: failed to retrieve response for brunhild.challenges.cloudflare.com. > Post ""https://cloudflare-dns.com/dns-query"": tls: failed to verify certificate: x"
+1688620,14,android,2026.9.9,,,0,0,0,0,0,350,Dio Retry,3912,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1688711,30,android,2026.9.9,,,0,11,2,9,0,535,Dio Retry,26924,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1689536,15,windows,2026.9.9,,,0,0,0,0,0,20,Main,12,"app/dns: failed to retrieve response for ipv<n>.msftconnecttest.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1690239,89,android,2026.9.9,,,0,9,5,4,0,4753,Dio Retry,31365,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1690982,33,android,2026.9.9,,,0,3,2,1,0,35,Dio App Request,1650,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1691251,12,android,2026.9.9,,,0,1,0,0,1,242,Dio Retry,324,proxy/tun: connection was refused
+1691361,13,android,2026.9.9,,,0,21,1,20,0,693,Dio Retry,2771,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1692118,22,android,2026.9.9,,,0,14,12,2,0,810,Dio Retry,1728,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1692541,2,android,2026.9.9,,,0,0,0,0,0,39,Dio Retry,0,
+1694195,6,android,2026.9.9,,,0,4,0,4,0,207,Dio Retry,19725,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1694329,21,android,2026.9.9,,,0,5,1,4,0,544,Dio Retry,1478,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1694568,211,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,276,Dio Retry,660,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1694922,19,android,2026.9.9,,,0,1,0,1,0,135,Dio Retry,150,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1695780,17,android,2026.9.9,,,0,3,0,3,0,339,Dio Retry,2146,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1696298,26,android,2026.9.9,,,0,4,1,3,0,58,Dio App Request,523,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1698087,2428,android,2026.9.9,,,0,12,0,12,0,3885,Dio App Request,271366,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1699682,4,android,2026.9.9,,,0,2,2,0,0,166,Dio Retry,488,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1700033,4,android,2026.9.9,,,0,6,1,5,0,323,Dio Retry,759,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1700566,16,android,2026.9.9,,,0,0,0,0,0,12,VpnBloc,127,proxy/tun: connection was refused
+1702099,43,android,2026.9.9,,,0,0,0,0,0,20,Dio App Request,258,proxy/tun: connection was refused
+1702720,20,android,2026.9.9,,,0,7,3,4,0,457,Dio Retry,721,proxy/tun: connection was refused
+1703834,20,android,2026.9.9,,,0,0,0,0,0,239,Dio Retry,75,proxy/tun: connection was refused
+1703964,6,androidTv,2026.9.9,,,0,0,0,0,0,30,Dio App Request,164,"app/dns: failed to retrieve response for assistant.duokanbox.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1703979,8,android,2026.9.9,,,0,0,0,0,0,62,Dio Retry,1278,"app/dns: failed to retrieve response for googleads.g.doubleclick.net. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1704048,1,android,2026.9.9,,,0,0,0,0,0,1,LoginChoiceMethodBloc,0,
+1704169,3,android,2026.9.9,,,0,2,0,2,0,303,Dio Retry,298,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1704522,1,android,2026.9.9,,,0,0,0,0,0,5,Main,0,
+1704696,19,android,2026.9.9,,,0,1,0,1,0,466,Dio Retry,5260,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1705699,34,android,2026.7.16|2026.7.7,,,0,4,4,0,0,8295,Dio Retry,46,proxy/tun: connection was refused
+1705988,21,android,2026.9.9,,,0,19,0,19,0,212,Dio Retry,21689,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1706659,80,android,2026.9.9,,,0,21,11,10,0,1910,Dio Retry,11326,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1706804,2,macOs,2026.9.9,,,0,2,0,2,0,725,WebSocketService,6292,"app/dns: failed to retrieve response for www.microsoft.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1707660,11,android,2026.9.9,,,0,5,1,4,0,446,Dio Retry,1009,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1707698,64,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,28,12,16,0,29732,Dio Retry,3510,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1707785,58,android,2026.9.9,,,0,0,0,0,0,640,Dio Retry,12026,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1710628,2,android,2026.9.9,,,0,0,0,0,0,32,Dio Retry,208,"app/dns: failed to retrieve response for play-fe.googleapis.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1710761,7,android,2026.9.9,,,0,0,0,0,0,24,Dio Retry,979,proxy/tun: connection was refused
+1710774,2,android,2026.9.9,,,0,0,0,0,0,30,Dio Retry,666,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1711233,14,android,2026.9.9,,,0,7,6,1,0,47,Dio Retry,1470,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1712528,15,android,2026.9.9,,,0,1,0,1,0,18,Dio Retry,6277,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.quad<n>.net/dns-query"": io: read/write on closed pipe"
+1713462,80,android,2026.8.19,,,0,0,0,0,0,248,Dio Retry,20188,"app/dns: failed to retrieve response for api<n>-normal-alisg.tiktokv.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1714590,5,android,2026.9.9,,,0,0,0,0,0,66,Dio Retry,537,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1715481,38,android,2026.9.9,,,0,7,2,5,0,190,Dio Retry,1178,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1715634,31,android,2026.9.9,,,0,4,1,3,0,339,Dio Retry,68870,"app/dns: failed to retrieve response for mobile.events.data.microsoft.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1717152,4,android,2026.9.9,,,0,3,3,0,0,946,Dio Retry,144,"app/dns: failed to retrieve response for api.ad.intl.xiaomi.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1718915,14,android,2026.9.9,,,0,0,0,0,0,79,Dio Retry,312,proxy/tun: connection was refused
+1719475,27,android,2026.9.9,,,0,4,1,3,0,700,Dio Retry,5430,"app/dns: failed to retrieve response for zvuk.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1719805,34,android,2026.9.9,,,0,0,0,0,0,68,Dio Retry,12608,"app/dns: failed to retrieve response for mobile.pipe.aria.microsoft.com. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+1720930,14,android,2026.9.9,,,0,0,0,0,0,577,Dio Retry,568,proxy/tun: connection was refused
+1722382,10,android,2026.9.9,,,0,4,0,4,0,191,Dio Retry,4137,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1722585,18,android,2026.9.9,,,0,19,7,12,0,322,Dio Retry,3626,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1722917,4,android,2026.9.9,,,0,9,1,8,0,2828,Dio Retry,4031,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1723916,3,android,2026.9.9,,,0,0,0,0,0,6,Dio Retry,1229,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1727444,12,android,2026.9.9,,,0,16,4,12,0,590,Dio Retry,9869,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1727488,28,android,2026.7.16|2026.9.9,,,0,2,1,1,0,67,Dio Retry,6321,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1727523,31,android,2026.9.9,,,0,0,0,0,0,281,Dio Retry,1200,"app/dns: failed to retrieve response for dns.nullsproxy.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1727651,286,android,2026.9.9,,,0,12,3,9,0,1942,Dio Retry,6501,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1727931,1,android,2026.9.9,,,0,2,0,2,0,93,Dio Retry,305,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1728924,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,3,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1729496,15,android,2026.9.9,,,0,3,3,0,0,216,Dio Retry,4724,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1729986,136,android,2026.9.9,,,0,0,0,0,0,1750,Dio Retry,1982,proxy/tun: connection was refused
+1730003,4,android,2026.9.9,,,0,0,0,0,0,301,Dio Retry,20,proxy/tun: connection was refused
+1730013,20,android,2026.9.9,,,0,0,0,0,0,17,Dio App Request,1115,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1730376,33,android,2026.9.9,,,0,1,1,0,0,175,Dio Retry,49002,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1730486,10,android,2026.9.9,,,0,0,0,0,0,39,Dio Retry,903,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1731364,5,android,2026.9.9,,,0,0,0,0,0,47,Dio Retry,0,
+1731749,12,android,2026.9.9,,,0,0,0,0,0,368,Dio Retry,451,proxy/tun: connection was refused
+1732161,1,android,2026.9.9,,,0,0,0,0,0,4,WebSocketClient,0,
+1732823,6,android,2026.9.9,,,0,7,0,7,0,722,Dio Retry,1299,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1733054,6,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,152,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1733284,1,android,2026.9.9,,,0,0,0,0,0,0,,0,
+1734681,2,android,2026.9.9,,,0,0,0,0,0,275,Dio Retry,612,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1735104,21,ios,2026.7.16,,,0,0,0,0,0,12,Dio Retry,42,proxy/tun: connection was refused
+1735468,2,android,2026.9.9,,,0,0,0,0,0,34,Dio Retry,2536,"app/dns: failed to retrieve response for api.pipster.win. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1736277,4,android,2026.9.9,,,0,0,0,0,0,0,,65,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1736577,4,android,2026.9.9,,,0,2,0,2,0,100,Dio Retry,180,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1737114,5,android,2026.9.9,,,0,0,0,0,0,17,Main,8,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+1737524,16,android,2026.9.9,,,0,1,1,0,0,519,Dio Retry,2405,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1738130,6,android,2026.9.9,,,0,0,0,0,0,11,Dio App Request,1980,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1739182,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1739466,6,android,2026.9.9,,,0,1,1,0,0,52,Dio Retry,5574,proxy/tun: connection was refused
+1739723,245,android,2026.5.14|2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,4,0,4,0,2762,Dio Retry,77085,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1739777,2,android,2026.9.9,,,0,0,0,0,0,12,Dio App Request,0,
+1740499,7,android,2026.9.9,,,0,4,1,3,0,128,Dio Retry,9329,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1741366,24,android,2026.9.9,,,0,23,5,18,0,1692,Dio Retry,18710,"app/dns: failed to retrieve response for api.pipster.win. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1742593,12,android,2026.9.9,,,0,5,0,5,0,25,Dio App Request,2880,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1742710,2,android,2026.9.9,,,0,0,0,0,0,48,Dio Retry,0,
+1742761,13,windows,2026.9.9,,,0,0,0,0,0,33,VpnBloc,7,"app/dns: failed to retrieve response for retracker.local. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1742847,1,androidTv,2026.9.9,,,0,2,2,0,0,0,,116,"app/dns: failed to retrieve response for proxy.example.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1744403,1,android,2026.9.9,,,0,0,0,0,0,11,Dio Retry,382,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1744998,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,22,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1745002,280,android,2026.9.9,,,0,26,5,21,0,4029,Dio Retry,33986,"app/dns: failed to retrieve response for rtb.nefta.app. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1745014,4,android,2026.9.9,,,0,0,0,0,0,11,Dio App Request,127,proxy/tun: connection was refused
+1745066,15,windows,2026.9.9,,,0,0,0,0,0,31,Main,10,"app/dns: failed to retrieve response for ipv<n>.msftconnecttest.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1745320,7,android,2026.9.9,,,0,3,2,1,0,232,Dio Retry,2120,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1745624,39,android,2026.9.9,,,0,0,0,0,0,114,Dio Retry,480,proxy/tun: connection was refused
+1746305,6,android,2026.9.9,,,0,0,0,0,0,73,Dio Retry,875,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1746727,5,android,2026.9.9,,,0,0,0,0,0,12,Dio Retry,0,
+1746923,2,android,2026.9.9,,,0,0,0,0,0,0,,0,
+1747490,2,android,2026.9.9,,,0,0,0,0,0,6,Dio Retry,0,
+1747646,3,android,2026.9.9,,,0,0,0,0,0,7,Dio App Request,0,
+1747703,20,android,2026.9.9,,,0,0,0,0,0,35,Dio Retry,79,"app/dns: failed to retrieve response for dns.nullsproxy.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1748492,2,android,2026.9.9,,,0,1,0,1,0,24,Dio App Request,73,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1749242,9,android,2026.4.15|2026.9.9,,,0,0,0,0,0,35,Dio App Request,153,"app/dns: failed to retrieve response for web.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1750338,11,android,2026.9.9,,,0,7,3,4,0,579,Dio Retry,603,proxy/tun: connection was refused
+1750399,6,android,2026.9.9,,,0,0,0,0,0,64,Dio Retry,19158,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1751614,2,android,2026.9.9,,,0,0,0,0,0,12,Dio App Request,0,
+1752664,17,android,2026.5.14|2026.9.9,,,0,0,0,0,0,916,Dio Retry,1077,"app/dns: failed to retrieve response for cabinet.taximaxim.ru. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1753381,3,android,2026.9.9,,,0,0,0,0,0,12,Dio App Request,66,"app/dns: failed to retrieve response for i.ytimg.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1753981,9,android,2026.9.9,,,0,0,0,0,0,81,Dio Retry,169,"app/dns: failed to retrieve response for api<n>-access-ttp.tiktokpangle.us. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1754303,4,android,2026.9.9,,,0,2,0,2,0,497,Dio Retry,2852,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1754364,12,android,2026.9.9,,,0,1,1,0,0,156,Dio Retry,10443,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1754403,20,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,9,Dio Retry,514,proxy/tun: connection was refused
+1754461,102,android,2026.9.9,,,0,17,0,17,0,496,Dio Retry,9468,"app/dns: failed to retrieve response for <n>.pool.ntp.org. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1754662,5,android,2026.9.9,,,0,2,0,2,0,1176,Dio Retry,229,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1755770,13,android,2026.9.9,,,0,0,0,0,0,18,Dio App Request,344,proxy/tun: connection was refused
+1755803,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1757054,2,android,2026.9.9,,,0,0,0,0,0,80,Dio Retry,1028,proxy/tun: connection was refused
+1757228,1,android,2026.9.9,,,0,0,0,0,0,0,,271,"app/dns: failed to retrieve response for i.ytimg.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1757402,2,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1757585,1,android,2026.9.9,,,0,0,0,0,0,14,Dio App Request,733,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1758321,3,android,2026.9.9,,,0,3,1,2,0,28,Dio Retry,2349,"app/dns: failed to retrieve response for redirector.googlevideo.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1758503,16,android,2026.9.9,,,0,0,0,0,0,1598,Dio Retry,0,
+1758605,2,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1759172,2,android,2026.9.9,,,0,2,1,1,0,9,Dio App Request,7,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1760253,4,android,2026.9.9,,,0,0,0,0,0,15,Dio App Request,11,"app/dns: failed to retrieve response for data.flurry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1760369,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1760932,5,android,2026.9.9,,,0,0,0,0,0,166,Dio Retry,87,"app/dns: failed to retrieve response for <n>.pool.ntp.org. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1761163,23,android,2026.9.9,,,0,2,0,2,0,173,Dio Retry,1755,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1761792,25,android,2026.9.9,,,0,1,0,1,0,1092,Dio Retry,46214,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1761816,2,android,2026.9.9,,,0,0,0,0,0,8,Dio App Request,0,
+1763254,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1764370,7,android,2026.9.9,,,0,2,0,2,0,94,Dio Retry,484,proxy/tun: connection was refused
+1764483,10,android,2026.9.9,,,0,14,5,9,0,868,Dio Retry,537,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1765055,4,android,2026.9.9,,,0,1,1,0,0,52,Dio Retry,82,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1765535,1,android,2026.9.9,,,0,0,0,0,0,0,,0,
+1765604,15,android,2026.9.9,,,0,0,0,0,0,34,Dio Retry,2970,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1766247,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1766426,2,macOs,2026.9.9,,,0,1,0,1,0,199,Dio App Request,11,proxy/tun: connection was refused
+1766707,37,android,2026.9.9,,,0,0,0,0,0,126,Dio Retry,70,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1767193,41,android,2026.9.9,,,0,6,3,3,0,546,Dio Retry,3593,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1768492,1,android,2026.8.19,,,0,0,0,0,0,16,Main,2,"app/dns: failed to retrieve response for get-v<n>.<n>ip.io. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1768526,11,android,2026.9.9,,,0,0,0,0,0,3373,Dio Retry,51993,"app/dns: failed to retrieve response for prod.sparkle.rylkngdm.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1768853,11,android,2026.8.19,,,0,15,11,4,0,62,Dio Retry,5849,proxy/tun: connection was refused
+1768938,4,android,2026.9.9,,,0,6,1,5,0,683,Dio Retry,1525,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1769472,2,android,2026.9.9,,,0,0,0,0,0,36,Dio Retry,30,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1770024,4,android,2026.9.9,,,0,2,2,0,0,116,Dio Retry,96,proxy/tun: connection was refused
+1770211,6,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,428,proxy/tun: connection was refused
+1770956,2,android,2026.9.9,,,0,0,0,0,0,12,Dio App Request,0,
+1771631,5,android,2026.9.9,,,0,1,0,1,0,23,Dio App Request,11,"app/dns: failed to retrieve response for nebula-api-cn.heytapmobi.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1772126,2,android,2026.9.9,,,0,0,0,0,0,7,Dio App Request,23,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1773529,3,android,2026.9.9,,,0,0,0,0,0,33,Main,0,
+1774439,6,windows,2026.9.9,,,0,0,0,0,0,7,Main,0,
+1775045,1,android,2026.9.9,,,0,0,0,0,0,55,Dio Retry,3,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1775353,1,,,,,0,0,0,0,0,6,Dio App Request,0,
+1776598,33,android,2026.9.9,,,0,11,0,11,0,464,Dio Retry,1085,"app/dns: failed to retrieve response for mobile.pipe.aria.microsoft.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1777264,5,android,2026.9.9,,,0,0,0,0,0,90,Dio Retry,3177,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1778065,1,android,2026.9.9,,,0,0,0,0,0,0,,0,
+1778842,6,android,2026.9.9,,,0,0,0,0,0,75,Dio Retry,1006,"app/dns: failed to retrieve response for dns.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1779275,3,android,2026.9.9,,,0,1,0,1,0,31,Dio Retry,393,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1779835,1,android,2026.8.19,,,0,0,0,0,0,4,RemoteConfig,0,
+1780086,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1780844,15,android,2026.9.9,,,0,0,0,0,0,90,Dio App Request,15112,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1781278,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1781355,131,windows,2026.7.16|2026.8.19|2026.9.22|2026.9.3|2026.9.9,,,0,1,0,0,1,7024,Dio Retry,722,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1781865,1,android,2026.9.9,,,0,0,0,0,0,0,,483,"app/dns: failed to retrieve response for static.pipstervpn.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1782029,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1783888,4,android,2026.9.9,,,0,0,0,0,0,106,Dio Retry,0,
+1783914,5,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,6,proxy/tun: connection was refused
+1784103,2,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1784365,4,android,2026.9.9,,,0,1,1,0,0,103,Dio Retry,288,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1784644,40,android,2026.8.19|2026.9.9,,,0,15,0,15,0,129,Dio Retry,3767,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1784765,3,windows,2026.9.22,,,0,0,0,0,0,0,,7,"app/dns: failed to retrieve response for retracker.local. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1784877,22,android,2026.4.15|2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,1326,Dio Retry,3962,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1785084,2,android,2026.9.9,,,0,0,0,0,0,76,Dio Retry,0,
+1785239,2,android,2026.9.9,,,0,0,0,0,0,98,Dio Retry,0,
+1785275,21,ios,2026.9.9,,,0,0,0,0,0,13,Dio App Request,360,proxy/tun: connection was refused
+1785484,2,android,2026.9.9,,,0,2,0,2,0,32,Dio Retry,897,"app/dns: failed to retrieve response for traffic-nts-ip-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1786451,8,android,2026.9.9,,,0,0,0,0,0,251,Dio Retry,20,"app/dns: failed to retrieve response for dns.nullsproxy.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1786505,38,android,2026.7.16|2026.9.9,,,0,4,0,4,0,249,Dio Retry,827,proxy/tun: connection was refused
+1786816,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1786835,6,android,2026.8.19,,,0,0,0,0,0,36,Dio App Request,70,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1787161,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1787294,6,android,2026.9.9,,,0,2,2,0,0,256,Dio Retry,7713,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1787310,7,android,2026.9.9,,,0,0,0,0,0,40,Dio App Request,40,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1788611,22,android,2026.9.9,,,0,0,0,0,0,59,Dio Retry,926,"app/dns: failed to retrieve response for api.moonactive.net. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1789028,3,android,2026.9.9,,,0,0,0,0,0,12,Dio App Request,1,"app/dns: failed to retrieve response for http://vibeaconstr.onezapp.com:<n>/analytics/upload. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1789742,2,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,68,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1789926,3,android,2026.9.9,,,0,0,0,0,0,39,Dio Retry,247,"app/dns: failed to retrieve response for <n>.pool.ntp.org. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1790231,1,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1790348,33,android,2026.9.9,,,0,21,3,18,0,220,Dio Retry,11919,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1790702,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1790718,5,android,2026.9.9,,,0,0,0,0,0,15,Dio App Request,22,"app/dns: failed to retrieve response for dns.nullsproxy.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1790735,5,android,2026.9.9,,,0,0,0,0,0,35,Dio App Request,2,proxy/tun: connection was refused
+1791438,4,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1791788,10,android,2026.9.9,,,0,0,0,0,0,124,Dio Retry,110,"app/dns: failed to retrieve response for www.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1792169,10,android,2026.9.9,,,0,3,0,3,0,108,Dio Retry,129,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1793024,5,android,2026.9.9,,,0,1,0,1,0,497,Dio Retry,1389,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1794076,3,android,2026.9.9,,,0,0,0,0,0,298,Dio Retry,58,proxy/tun: connection was refused
+1794598,3,android,2026.9.9,,,0,0,0,0,0,28,Dio Retry,8290,"app/dns: failed to retrieve response for log<n>-platform-ycru.tiktokv.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1794656,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1795700,3,android,2026.9.9,,,0,0,0,0,0,168,Dio Retry,170,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1796555,3,android,2026.9.9,,,0,0,0,0,0,67,Dio Retry,8613,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1796930,1,android,2026.9.9,,,0,2,0,2,0,4,Dio Retry,52,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1797167,11,android,2026.9.9,,,0,11,0,11,0,290,Dio Retry,5883,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1797599,15,android,2026.9.9,,,0,0,0,0,0,362,Dio Retry,472,"app/dns: failed to retrieve response for www.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1797840,36,android,2026.9.9,,,0,0,0,0,0,98,Dio Retry,4381,"app/dns: failed to retrieve response for api.vk.ru. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1798504,3,android,2026.9.9,,,0,0,0,0,0,17,Dio App Request,0,
+1798583,1,android,2026.9.9,,,0,1,0,1,0,21,Dio App Request,4,"app/dns: failed to retrieve response for rr<n>---sn-<n>o<n>g<n>-<n>v.googlevideo.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1798784,5,android,2026.9.9,,,0,0,0,0,0,158,Dio Retry,0,
+1799773,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1800962,5,android,2026.9.9,,,0,0,0,0,0,10,Main,185,"app/dns: failed to retrieve response for ip<n>.tracker-api.my.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1802164,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1802405,12,android,2026.9.9,,,0,0,0,0,0,21,Dio App Request,38,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1802989,7,android,2026.9.9,,,0,1,0,1,0,43,Dio Retry,183,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1803532,5,android,2026.9.9,,,0,0,0,0,0,460,Dio Retry,0,
+1804481,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1804637,2,android,2026.9.9,,,0,0,0,0,0,9,Dio Retry,1083,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.adguard-dns.com/dns-query"": context deadline exceeded"
+1804743,4,android,2026.9.9,,,0,0,0,0,0,1,Main,0,
+1805336,1,androidTv,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1805380,18,android,2026.9.9,,,0,0,0,0,0,268,Dio Retry,19670,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1805813,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1808245,20,android,2026.9.9,,,0,2,0,2,0,1594,Dio Retry,1939,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1808650,3,android,2026.9.9,,,0,0,0,0,0,1,Dio App Request,175,"app/dns: failed to retrieve response for encrypted-tbn<n>.gstatic.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1808806,2,android,2026.9.9,,,0,3,0,3,0,180,Dio Retry,189,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1809293,1,android,2026.9.9,,,0,0,0,0,0,13,Dio App Request,473,"app/dns: failed to retrieve response for gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1809370,2,android,2026.9.9,,,0,0,0,0,0,9,Main,0,
+1811792,2,android,2026.9.9,,,0,0,0,0,0,14,Dio App Request,164,"app/dns: failed to retrieve response for firebaseinappmessaging.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1813657,4,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,1131,"app/dns: failed to retrieve response for j.sni.global.fastly.net. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+1814146,2,androidTv,2026.9.9,,,0,0,0,0,0,0,,241,"app/dns: failed to retrieve response for clients<n>.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1814204,5,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1817475,8,android,2026.9.9,,,0,0,0,0,0,75,Dio Retry,4557,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1817625,294,android,2026.2.27|2026.3.10|2026.4.15|2026.5.14|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,20,3,17,0,489,Dio Retry,2540,proxy/tun: connection was refused
+1818404,4,android,2026.9.9,,,0,0,0,0,0,40,Dio App Request,0,
+1818742,4,android,2026.9.9,,,0,0,0,0,0,26,Dio Retry,0,
+1818819,9,android,2026.9.9,,,0,1,1,0,0,48,Dio Retry,6,"app/dns: failed to retrieve response for v<n>.tiktokcdn.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1818885,3,android,2026.9.9,,,0,1,0,1,0,41,Dio Retry,0,
+1819946,2,android,2026.9.9,,,0,0,0,0,0,435,Dio Retry,9947,"app/dns: failed to retrieve response for api.pipster.win. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1820279,3,android,2026.9.9,,,0,0,0,0,0,138,Dio Retry,90,"app/dns: failed to retrieve response for i.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1820390,3,android,2026.9.9,,,0,0,0,0,0,19,Main,0,
+1820932,114,android,2026.7.16|2026.8.19|2026.9.9,,,0,30,0,30,0,1040,Dio Retry,22546,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": context deadline exceeded"
+1821300,7,android,2026.9.9,,,0,0,0,0,0,74,Dio Retry,0,
+1821520,6,ios,2026.9.9,,,0,0,0,0,0,0,,697,"app/dns: failed to retrieve response for <n>fjpoi.skadsdkless.appsflyersdk.com. > Post ""https://dns.google/dns-query"": EOF"
+1822077,8,android,2026.9.9,,,0,2,1,1,0,707,Dio Retry,17248,"app/dns: failed to retrieve response for android.googleapis.com. > Post ""https://dns.quad<n>.net/dns-query"": context deadline exceeded"
+1822306,2,android,2026.9.9,,,0,0,0,0,0,96,Dio Retry,723,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1822545,39,android,2026.9.9,,,0,0,0,0,0,128,Dio App Request,178,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1822762,7,android,2026.9.9,,,0,0,0,0,0,59,Dio Retry,782,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1823103,3,android,2026.9.9,,,0,0,0,0,0,0,,146,"app/dns: failed to retrieve response for <n>.pool.ntp.org. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1823104,6,android,2026.9.9,,,0,0,0,0,0,16,Dio App Request,19,proxy/tun: connection was refused
+1824548,7,android,2026.9.9,,,0,0,0,0,0,78,Dio Retry,19,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1825105,14,android,2026.9.9,,,0,0,0,0,0,24,Dio App Request,1136,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+1825593,9,android,2026.9.9,,,0,0,0,0,0,40,Dio Retry,726,proxy/tun: connection was refused
+1825643,3,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,422,"app/dns: failed to retrieve response for play-fe.googleapis.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1826094,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1827596,8,android,2026.9.9,,,0,0,0,0,0,200,Dio Retry,6187,"app/dns: failed to retrieve response for beacons<n>.gvt<n>.com. > Post ""https://dns.quad<n>.net/dns-query"": context deadline exceeded"
+1827926,12,android,2026.9.9,,,0,0,0,0,0,187,Dio Retry,13588,"app/dns: failed to retrieve response for ohttp-relay-safebrowsing-android.google.fastly-edge.com. > Post ""https://dns.google/dns-query"": io: read/write on close"
+1828290,12,android,2026.9.9,,,0,10,0,10,0,786,Dio Retry,5466,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.quad<n>.net/dns-query"": context deadline exceeded"
+1829044,2,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1829618,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1829781,1,android,2026.9.9,,,0,0,0,0,0,21,Dio App Request,0,
+1831331,1,android,2026.9.9,,,0,0,0,0,0,10,Dio App Request,0,
+1831387,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1831548,3,androidTv,2026.9.9,,,0,1,1,0,0,354,Dio Retry,2,"app/dns: failed to retrieve response for a<n>qjkbbsk<n>qn<n>u-ats.iot.eu-central-<n>.amazonaws.com. > Post ""https://dns.google/dns-query"": context deadline exce"
+1831731,4,android,2026.9.9,,,0,0,0,0,0,224,Dio Retry,281,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1832080,4,android,2026.9.9,,,0,0,0,0,0,15,Dio App Request,0,
+1833736,1,android,2026.9.9,,,0,0,0,0,0,15,Dio App Request,0,
+1835009,1,android,2026.9.9,,,0,0,0,0,0,15,Dio Retry,0,
+1835108,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,583,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1835554,1,android,2026.9.9,,,0,0,0,0,0,0,,0,
+1835777,1,android,2026.9.9,,,0,0,0,0,0,7,Dio App Request,0,
+1836170,3,android,2026.9.9,,,0,0,0,0,0,11,Dio App Request,3,proxy/tun: connection was refused
+1836550,9,android,2026.8.19|2026.9.9,,,0,2,0,2,0,93,Dio Retry,11,proxy/tun: connection was refused
+1836665,8,android,2026.9.9,,,0,7,4,3,0,348,Dio Retry,4208,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1838278,1,android,2026.9.9,,,0,0,0,0,0,3,Dio App Request,0,
+1838356,5,android,2026.4.15|2026.9.9,,,0,1,0,1,0,238,Dio Retry,581,"app/dns: failed to retrieve response for gateway.discord.gg. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1839325,116,android,2026.9.9,,,0,38,38,0,0,12517,Dio Retry,67996,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://cloudflare-dns.com/dns-query"": io: read/write on closed pipe"
+1839414,9,android,2026.9.9,,,0,13,10,3,0,189,Dio Retry,475,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1840178,51,android,2026.9.9,,,0,0,0,0,0,361,Dio Retry,4885,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1840800,6,android,2026.9.9,,,0,0,0,0,0,57,Dio Retry,0,
+1841682,6,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1841794,4,android,2026.9.9,,,0,0,0,0,0,24,Dio Retry,86,proxy/tun: connection was refused
+1841892,3,android,2026.9.9,,,0,0,0,0,0,4,Dio App Request,22,"app/dns: failed to retrieve response for mtalk.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1842475,1,android,2026.9.9,,,0,2,0,2,0,796,Dio Retry,19548,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1842611,7,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1844367,1,android,2026.9.9,,,0,0,0,0,0,6,Dio Retry,3,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1844719,3,android,2026.9.9,,,0,1,1,0,0,42,Dio Retry,33,"app/dns: failed to retrieve response for <n>.pool.ntp.org. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1845679,1,androidTv,2026.9.9,,,0,0,0,0,0,15,Dio App Request,249,"app/dns: failed to retrieve response for clients<n>.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1846055,13,android,2026.9.9,,,0,0,0,0,0,103,Dio Retry,562,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1846585,4,androidTv,2026.9.9,,,0,0,0,0,0,15,Dio App Request,83,"app/dns: failed to retrieve response for clients<n>.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1846692,2,android,2026.9.9,,,0,0,0,0,0,12,Main,0,
+1848050,1,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1848294,1,android,2026.9.9,,,0,0,0,0,0,18,Dio Retry,0,
+1848494,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1849014,4,android,2026.9.9,,,0,0,0,0,0,76,Main,0,
+1849548,4,macOs,2026.9.9,,,0,0,0,0,0,39,Main,0,
+1849678,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1849827,3,android,2026.9.9,,,0,0,0,0,0,28,Dio App Request,247,"app/dns: failed to retrieve response for cdn.id.supercell.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1850235,1,android,2026.9.9,,,0,0,0,0,0,0,,304,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1850377,2,android,2026.9.9,,,0,0,0,0,0,32,Dio Retry,0,
+1850521,6,android,2026.9.9,,,0,0,0,0,0,12,Dio App Request,0,
+1850613,2,android,2026.9.9,,,0,2,1,1,0,450,Dio Retry,1405,"app/dns: failed to retrieve response for translate.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+1850862,1,android,2026.9.9,,,0,0,0,0,0,9,Dio App Request,0,
+1850915,1,androidTv,2026.9.9,,,0,0,0,0,0,9,Dio App Request,111,"app/dns: failed to retrieve response for clients<n>.google.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+1850946,13,androidTv,2026.9.9,,,0,0,0,0,0,27,Dio App Request,523,"app/dns: failed to retrieve response for youtubei.googleapis.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+1851979,2,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,5,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+1852892,2,android,2026.9.9,,,0,0,0,0,0,8,Dio App Request,0,
+1852985,2,android,2026.9.9,,,0,0,0,0,0,22,Dio Retry,0,
+1853722,1,android,2026.9.9,,,0,0,0,0,0,6,Dio App Request,0,
+1854107,1,android,2026.9.9,,,0,0,0,0,0,4,Dio App Request,0,
+1855905,1,android,2026.9.9,,,0,0,0,0,0,18,Dio App Request,0,
+1856584,2,android,2026.9.9,,,0,0,0,0,0,38,Dio Retry,0,
+1857326,3,android,2026.9.9,,,0,0,0,0,0,33,Dio Retry,0,
+209876,73,android,2026.6.11|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,7,0,7,0,11648,Dio Retry,1358,proxy/tun: connection was refused
+235872,101,android,2025.12.25|2026.2.27|2026.4.15|2026.4.7|2026.5.14|2026.6.11|2026.6.3|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,7,7,0,0,5245,Dio Retry,555,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+254896,52,android,2026.7.16|2026.8.19|2026.9.9,,,0,48,7,41,0,3310,Dio Retry,9252,[<n>] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)
+259747,241,android,2026.2.13|2026.3.10|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,5,5,0,0,1116,Dio Retry,5273,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+291,29,macOs,2025.05.14|2025.06.02|2026.4.29|2026.6.11|2026.7.16|2026.7.7,,,0,1,0,0,1,1384,WebSocketService,13485,"app/dns: failed to retrieve response for drivefrontend-pa.googleapis.com. > Post ""https://dns.adguard-dns.com/dns-query"": context canceled"
+307302,83,android,2026.3.10|2026.4.14|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,6,3,3,0,2461,Dio Retry,97,proxy/tun: connection was refused
+328999,10,android,2026.7.16|2026.9.9,,,0,0,0,0,0,228,Dio Retry,7,proxy/tun: connection was refused
+337350,19,android,2026.8.19|2026.9.9,,,0,2,1,1,0,801,Dio Retry,22507,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+343419,171,android,2026.3.10|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,4,0,0,4,1440,Dio Retry,18924,"app/dns: failed to retrieve response for mobile.events.data.microsoft.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+347113,16,windows,2026.9.9,,,0,0,0,0,0,440,Dio Retry,0,
+351302,12,android,2026.7.16|2026.9.9,,,0,0,0,0,0,52,Main,0,
+351364,5,android,2026.9.9,,,0,0,0,0,0,23,Main,0,
+353668,46,android,2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,11,1,4,6,6533,Dio Retry,13238,"app/dns: failed to retrieve response for beacons<n>.gvt<n>.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+356250,1,android,2026.9.9,,,0,0,0,0,0,19,Main,0,
+357307,77,android,2026.7.16|2026.7.7|2026.9.9,,,0,0,0,0,0,1738,Dio Retry,98,proxy/tun: connection was refused
+365417,25,android,2026.4.15|2026.4.7|2026.5.14|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,0,0,0,0,69,Dio Retry,127,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+376995,5,android,2026.9.9,,,0,0,0,0,0,4,WebSocketClient,0,
+378460,136,android,2026.5.14|2026.7.7|2026.9.9,,,0,26,19,7,0,3452,Dio Retry,2702,proxy/tun: connection was refused
+380065,284,android,2026.4.14|2026.4.29|2026.5.14|2026.6.11|2026.6.3|2026.7.7|2026.8.19,,,0,8,0,8,0,4255,WebSocketService,7831,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+38834,17,android,2026.9.9,,,0,2,0,0,2,179,Dio Retry,6983,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+391328,139,android,2026.4.15|2026.4.29|2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,18,6,12,0,587,WebSocketService,1361,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+424053,3,android,2026.9.9,,,0,0,0,0,0,155,Dio Retry,0,
+445796,98,android,2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,12,3,9,0,1786,Dio Retry,3565,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+472325,105,android,2026.5.14|2026.6.11|2026.6.5|2026.7.16,,,0,4,0,4,0,578,WebSocketService,329,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+489420,117,android,2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,60,10,50,0,5083,Dio Retry,1861,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+494187,122,android,2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,4,2,2,0,22893,Dio Retry,835,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+501392,91,android,2026.5.14|2026.6.3|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,9,5,4,0,3150,Dio Retry,8249,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+51432,51,android,2026.9.9,,,0,8,8,0,0,888,Dio Retry,210336,"app/dns: failed to retrieve response for i.instagram.com. > Post ""https://dns.google/dns-query"": context canceled"
+515034,41,android,2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,2,0,2,0,523,Dio Retry,5194,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+516377,537,android,2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,30,0,30,0,1926,Dio Retry,222321,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+523746,4,android,2026.9.9,,,0,0,0,0,0,0,,6174,proxy/tun: connection was refused
+526573,20,android,2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.9.9,,,0,2,0,2,0,158,Dio Retry,3784,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+527288,88,android,2026.5.14|2026.6.3|2026.7.16|2026.7.7|2026.9.9,,,0,167,63,104,0,2670,Dio Retry,7648,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+528243,115,android,2026.9.9,,,0,7,1,6,0,641,Dio Retry,14968,proxy/tun: connection was refused
+543255,35,android,2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,1,0,0,1,1875,Dio Retry,3995,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+546136,91,android,2026.6.11|2026.6.5|2026.7.16|2026.7.7,,,0,19,8,11,0,4694,Dio Retry,117,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+552252,17,android,2026.9.9,,,0,1,0,1,0,343,Dio Retry,4,"app/dns: failed to retrieve response for rr<n>---sn-aigl<n>nsd.googlevideo.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+55232,1571,windows,2025.09.04|2025.11.20|2026.3.10|2026.9.9,,,0,2,0,0,2,52666,ProfilePollingService.poll(),934,proxy/tun: operation timed out
+559674,110,android,2026.6.11|2026.6.25|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,11,4,7,0,1104,WebSocketService,2183,proxy/tun: connection was refused
+569791,245,android,2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,83,8,75,0,6606,Dio Retry,8464,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+570730,8,windows,2026.9.9,,,0,0,0,0,0,13,Main,0,
+586506,199,android,2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,25,12,13,0,5588,Dio Retry,4916,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+587972,397,android,2026.6.11|2026.6.25|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,26,12,14,0,4811,Dio Retry,4551,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+594669,23,android,2026.6.11|2026.7.7|2026.9.9,,,0,0,0,0,0,148,WebSocketService,80,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+597601,541,android,2026.6.11|2026.6.25|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,2,0,0,2,9804,Dio Retry,1998,proxy/tun: connection was refused
+598428,26,android,2026.6.11|2026.6.5|2026.7.16,,,0,6,1,5,0,221,Dio Retry,57,proxy/tun: connection was refused
+598893,93,android,2026.6.11|2026.7.16|2026.7.7|2026.9.9,,,0,35,9,26,0,9736,Dio Retry,3712,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+599850,40,android,2026.6.11|2026.6.25|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,3,3,0,0,631,WebSocketService,154,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+604669,369,android,2025.11.20|2025.12.25|2026.2.27|2026.6.11|2026.7.16|2026.7.7,,,0,6,2,4,0,3043,Dio Retry,19137,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+606877,62,android,2026.3.10|2026.4.15|2026.4.7|2026.6.11|2026.6.3|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,37,9,28,0,8480,Dio Retry,10590,"app/dns: failed to retrieve response for mobile.pipe.aria.microsoft.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+610200,56,android,2026.6.11|2026.6.25|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,7,4,3,0,7090,Dio Retry,2553,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+611850,173,android,2026.6.11|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,17,6,11,0,1419,Dio Retry,6958,proxy/tun: connection was refused
+613349,36,android,2026.7.16|2026.9.9,,,0,1,0,1,0,319,Dio Retry,3460,proxy/tun: connection was refused
+616805,77,android,2026.6.11|2026.6.25|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,4,0,4,0,348,Dio Retry,3567,proxy/tun: connection was refused
+624846,33,android,2026.7.16|2026.8.19|2026.9.9,,,0,5,4,1,0,595,Dio Retry,30805,[<n>] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)
+637957,134,android,2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,27,16,11,0,2248,WebSocketService,1086,"app/dns: failed to retrieve response for g.whatsapp.net. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+639099,279,android,2026.6.11|2026.6.25|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,10,4,6,0,629,WebSocketService,23804,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+643554,52,android,2026.6.11|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,1264,Dio Retry,121,proxy/tun: connection was refused
+650930,100,android,2026.6.11|2026.7.16|2026.7.7,,,0,24,0,24,0,12191,Dio Retry,174,proxy/tun: connection was refused
+654158,351,android,2026.6.11|2026.7.16|2026.7.7|2026.9.9,,,0,54,10,44,0,1573,Dio Retry,23343,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+656725,280,android,2025.11.20|2025.12.25|2025.12.4|2026.1.22|2026.2.13|2026.2.27|2026.3.10|2026.4.14|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,1,0,1,0,843,Dio Retry,9551,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+661561,719,android,2025.12.25|2026.1.22|2026.2.27|2026.3.10|2026.4.15|2026.4.7|2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,132,15,117,0,52035,Dio Retry,56823,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+665658,389,android,2025.12.25|2026.1.22|2026.2.13|2026.2.27|2026.3.10|2026.4.14|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,46,19,27,0,14855,Dio Retry,26223,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+672590,264,android,2026.7.16|2026.7.7,,,0,31,12,19,0,2955,Dio Retry,208,proxy/tun: connection was refused
+672959,121,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,6,0,6,0,888,Dio Retry,36909,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+676289,390,android,2026.7.7|2026.9.9,,,0,7,0,7,0,3385,Dio Retry,1253,proxy/tun: connection was refused
+67843,376,android,2025.09.04|2025.10.30|2025.11.20|2025.12.12|2025.12.25|2025.12.4|2026.1.22|2026.2.13|2026.2.27|2026.3.10|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,699,Dio Retry,5742,"app/dns: failed to retrieve response for event-assets.clashroyale.com. > Post ""https://dns.google/dns-query"": context canceled"
+680197,230,android,2026.6.11|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,507,Dio Retry,323,proxy/tun: connection was refused
+680322,209,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,92,81,11,0,10365,Dio Retry,6400,proxy/tun: connection was refused
+686869,1047,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,10,1,9,0,14431,Dio Retry,20017,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+688265,47,ios,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,406,Dio Retry,20083,"app/dns: failed to retrieve response for eu-irl-<n>.s<n>.dualstack.eu-west-<n>.amazonaws.com. > Post ""https://dns.google/dns-query"": EOF"
+690683,25,android,2026.7.16|2026.7.7|2026.9.9,,,0,9,8,1,0,2304,Dio Retry,249,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+699408,144,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,25,14,11,0,829,Dio Retry,3133,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+702763,373,android,2026.7.16|2026.7.7,,,0,98,16,82,0,12930,Dio Retry,1614,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+705404,176,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,14,6,8,0,22926,Dio Retry,11386,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+728990,347,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,12,7,5,0,588,Dio Retry,11256,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+730336,44,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,9,6,3,0,566,Dio Retry,2930,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+734399,72,android,2026.7.16|2026.7.7|2026.9.9,,,0,33,19,14,0,3068,Dio Retry,197,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+736522,8,android,2026.9.9,,,0,0,0,0,0,596,Dio Retry,37628,"app/dns: failed to retrieve response for vcs-sg.capcutapi.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+738349,388,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,383,35,348,0,12465,Dio Retry,47787,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+744269,429,android,2026.7.16|2026.7.7|2026.9.9,,,0,209,3,206,0,120677,Dio Retry,6137,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+753636,865,android,2026.6.11|2026.6.25|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,34,30,4,0,9405,Dio Retry,9150,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+766673,184,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,35,25,10,0,2725,Dio Retry,17559,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+76875,13,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,40,Dio Retry,4,proxy/tun: connection was refused
+772904,23,android,2026.7.16|2026.7.7|2026.9.9,,,0,0,0,0,0,773,Dio Retry,145,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+775948,18,android,2026.7.7|2026.9.9,,,0,0,0,0,0,54,RemoteConfig,222,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+776726,333,android,2026.5.14|2026.6.3|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,27,15,12,0,10006,Dio Retry,32694,"app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+777222,47,android,2026.7.16|2026.7.7|2026.9.9,,,0,6,0,6,0,919,Dio Retry,682,proxy/tun: connection was refused
+778350,41,android,2026.7.16|2026.7.7|2026.9.9,,,0,12,2,10,0,2839,Dio Retry,1029,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+78136,136,windows,2025.11.20|2026.3.10|2026.9.9,,,0,0,0,0,0,994,Dio Pulling,47,"app/dns: failed to retrieve response for ipv<n>.msftconnecttest.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+783908,22,android,2026.5.14|2026.7.16|2026.7.7|2026.8.19,,,0,17,0,17,0,2673,Dio Retry,2277,proxy/tun: connection was refused
+788579,410,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,13,8,5,0,3098,Dio Retry,11681,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+789517,192,android,2026.7.16|2026.7.7|2026.9.9,,,0,4,0,4,0,4714,Dio Retry,716,proxy/tun: connection was refused
+7926,68,windows,2026.7.16|2026.9.22,,,0,0,0,0,0,437,Dio Retry,10,proxy/tun: connection was refused
+798073,153,android,2026.7.16|2026.7.7|2026.9.9,,,0,2,0,0,2,13540,Dio Retry,106364,"app/dns: failed to retrieve response for android.googleapis.com. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+799259,130,android,2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,34,18,16,0,430,WebSocketService,45535,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": io: read/write on closed pipe"
+799911,171,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,18,0,18,0,1012,Dio Retry,13456,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://cloudflare-dns.com/dns-query"": context deadline exceeded"
+799945,166,android,2026.5.14|2026.7.16|2026.8.19|2026.9.9,,,0,17,14,3,0,1578,Dio Retry,3933,"app/dns: failed to retrieve response for test-gateway.instagram.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+801349,463,android,2026.4.15|2026.4.29|2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,12,4,8,0,8208,Dio Retry,8948,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+801539,849,android,2026.4.14|2026.4.15|2026.4.29|2026.5.14|2026.6.11|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,49,7,42,0,3784,WebSocketService,16638,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+802035,3861,android,2026.7.16|2026.7.7|2026.9.9,,,0,1484,62,1422,0,398672,Dio Retry,26204,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+802666,1482,android,2026.4.14|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.5|2026.7.16|2026.7.7,,,0,6,0,6,0,2544,Main,362,proxy/tun: connection was refused
+805822,83,android,2026.7.16|2026.7.7|2026.9.9,,,0,3,0,3,0,15445,Dio Retry,700,proxy/tun: connection was refused
+813649,616,android,2025.07.01|2025.08.07|2025.09.04|2025.12.12|2025.12.25|2026.1.22|2026.2.13|2026.2.27|2026.3.10|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,0,0,0,0,8587,Main,18080,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+814716,21,android,2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,7094,Dio Retry,627,proxy/tun: connection was refused
+826583,26,windows,2026.7.16,,,0,0,0,0,0,1276,Dio Retry,39,proxy/tun: operation timed out
+829243,508,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,12,0,12,0,2722,Dio Retry,10035,"app/dns: failed to retrieve response for prod.sparkle.royalmatch-events.drmgms.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+830305,8,android,2026.7.16|2026.7.7|2026.9.9,,,0,0,0,0,0,925,Dio Retry,6,proxy/tun: connection was refused
+832459,162,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,12,8,4,0,2494,Dio Retry,17350,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+832504,28,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,6,4,2,0,1196,Dio Retry,3570,"app/dns: failed to retrieve response for play.googleapis.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+840638,34,android,2026.4.15|2026.4.29|2026.5.14|2026.6.11|2026.6.25|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,0,0,0,0,1434,Dio Retry,1979,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+851875,318,android,2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,48,46,2,0,2705,Dio Retry,2155,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+853148,38,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,16,6,10,0,1006,Dio Retry,2863,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+855124,78,android,2026.7.16|2026.7.7|2026.9.9,,,0,2,1,1,0,2362,Dio Retry,888,proxy/tun: connection was refused
+857031,373,windows,2026.7.7|2026.9.9,,,0,0,0,0,0,5458,Dio Retry,364,proxy/tun: connection was refused
+857131,42,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,19,3,16,0,11358,Dio Retry,1887,"app/dns: failed to retrieve response for accounts.google.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+859584,109,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,3152,Dio Retry,8410,proxy/tun: connection was refused
+866945,167,android,2026.7.16|2026.7.7|2026.8.19,,,0,7,1,6,0,3215,Dio Retry,21279,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+869616,38,android,2026.7.16|2026.7.7|2026.9.9,,,0,6,0,6,0,101,Dio Retry,5,proxy/tun: connection was refused
+873746,87,android,2026.7.16|2026.7.7|2026.9.9,,,0,15,3,12,0,941,Dio Retry,1809,proxy/tun: connection was refused
+874215,133,android,2026.3.10|2026.4.14|2026.4.15|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.25|2026.6.3|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,16,1,15,0,13144,Dio Retry,82911,"app/dns: failed to retrieve response for log<n>-platform-ycru.tiktokv.com. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+877840,86,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,24,21,3,0,11386,Dio Retry,2353,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+884688,15,android,2026.7.16|2026.7.7,,,0,9,0,9,0,614,Dio Retry,796,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+890742,319,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,2,2,0,0,584,Dio Retry,2283,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+890991,232,android,2026.4.29|2026.5.14|2026.7.16|2026.7.7|2026.9.9,,,0,1,1,0,0,2666,WebSocketService,1098,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+899366,59,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,29,4,25,0,9330,Dio Retry,7759,proxy/tun: connection was refused
+901454,308,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,19,1,18,0,5115,Dio Retry,26370,"app/dns: failed to retrieve response for kinesis.us-east-<n>.amazonaws.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+909600,155,android,2026.7.16|2026.8.19|2026.9.9,,,0,4,3,1,0,670,Dio Retry,2960,proxy/tun: connection was refused
+917196,76,android,2026.7.16|2026.7.7|2026.9.9,,,0,0,0,0,0,44,Dio Retry,159,proxy/tun: connection was refused
+925710,85,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,3,0,3,0,336,Dio Retry,3270,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+929882,18,android,2026.7.16,,,0,10,10,0,0,82,Dio App Request,133,proxy/tun: connection was refused
+935408,53,android,2026.7.16|2026.7.7|2026.9.9,,,0,35,3,32,0,1588,Dio Retry,2463,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+944447,16,android,2026.7.16|2026.9.9,,,0,0,0,0,0,268,Dio Retry,0,
+945973,21,android,2026.7.16|2026.7.7|2026.8.19|2026.9.9,,,0,0,0,0,0,571,Dio Retry,15192,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.google/dns-query"": context deadline exceeded"
+951,97,macOs,2026.7.16,,,0,8,2,3,3,336,WebSocketClient,234,proxy/tun: connection was refused
+952729,38,android,2026.8.19|2026.9.9,,,0,0,0,0,0,117,Dio Retry,5915,"app/dns: failed to retrieve response for e<n>.whatsapp.net. > Post ""https://dns.adguard-dns.com/dns-query"": io: read/write on closed pipe"
+955281,33,android,2026.7.16|2026.8.19|2026.9.9,,,0,6,2,4,0,2106,Dio Retry,1822,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+959,17,macOs,2026.7.16,,,0,3,1,2,0,574,WebSocketService,108,proxy/tun: connection was refused
+960,8,macOs,2026.7.16,,,0,1,1,0,0,2529,Dio App Request,3139,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+962487,107,android,2026.3.10|2026.4.29|2026.4.7|2026.5.14|2026.6.11|2026.6.5|2026.7.16|2026.7.7|2026.9.9,,,0,13,0,13,0,3438,Dio Retry,1746,[<n>] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)
+9635,99,android,2025.06.03|2025.07.01|2025.08.07|2025.09.04|2025.10.30|2025.11.20|2025.12.12|2025.12.25|2025.12.4|2026.1.22|2026.2.13|2026.2.27|2026.4.29|2026.5.14|2026.9.9,,,0,0,0,0,0,2507,Main,3648,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+965,6,macOs,2026.7.16,,,0,7,2,5,0,2137,Dio App Request,352,proxy/tun: connection was refused
+965323,11,android,2026.7.16,,,0,1,1,0,0,73,Dio Retry,291,proxy/tun: connection was refused
+965845,19,android,2026.7.16,,,0,2,0,2,0,768,Dio Retry,16,proxy/tun: connection was refused
+966273,18,android,2026.7.16,,,0,0,0,0,0,44,Dio Retry,163,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+972916,9,android,2026.7.16,,,0,1,1,0,0,20,Dio Retry,6,proxy/tun: connection was refused
+980857,51,android,2026.7.16|2026.9.9,,,0,1,0,1,0,106,Dio Retry,1478,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+981861,222,android,2026.7.16|2026.8.19|2026.9.9,,,0,16,12,4,0,2191,Dio Retry,8899,"app/dns: failed to retrieve response for <uuid>netseer-ipaddr-assoc.xy.fbcdn.net. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+988956,41,android,2026.7.16|2026.8.19|2026.9.9,,,0,2,1,1,0,408,Dio Retry,7823,"app/dns: failed to retrieve response for ire-oneid.shalltry.com. > Post ""https://dns.quad<n>.net/dns-query"": EOF"
+989930,15,android,2026.7.16|2026.7.7|2026.9.9,,,0,1,1,0,0,126,Dio Retry,1904,"app/dns: failed to retrieve response for lar.bystys.tech. > Post ""https://dns.google/dns-query"": io: read/write on closed pipe"
+990059,14,android,2026.7.16|2026.8.19|2026.9.9,,,0,0,0,0,0,2738,Dio Retry,22,proxy/tun: connection was refused
+990497,172,android,2026.7.16|2026.8.19|2026.9.9,,,0,1,0,1,0,3642,Dio Retry,17590,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+994107,136,android,2026.7.16,,,0,71,26,45,0,2521,Dio Retry,640,proxy/tun: connection was refused
+996047,93,android,2026.7.16|2026.9.9,,,0,18,4,14,0,8765,Dio Retry,7752,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+998100,197,android,2026.7.16|2026.8.19|2026.9.9,,,0,4,4,0,0,2677,Dio Retry,4531,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request
+998288,33,android,2026.7.16,,,0,22,7,14,1,3334,Dio Retry,214,app/dns: UDP:<n>.<n>.<n>.<n>:<n> cannot find the pending request

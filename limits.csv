@@ -1,0 +1,5 @@
+grp,users,avg_ads,med_ads,err_per_file
+none,351,3.2,0.0,17.8
+both,246,67.8,15.5,61.5
+time,131,15.9,1.0,53.8
+traffic,59,13.8,4.0,51.8

@@ -1,0 +1,5 @@
+product_id,product,orders,paid_orders,success_pct,revenue
+5,Lite,82141,41725,50.8,10253012.0
+2,Silver,13217,5437,41.1,3516222.0
+3,Gold,1296,487,37.6,421691.0
+4,Diamond,432,95,22.0,92393.0

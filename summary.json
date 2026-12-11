@@ -1,0 +1,21 @@
+{
+  "users": 1844880,
+  "connections": 22750410,
+  "connection_users": 1284664,
+  "ads": 7552651,
+  "ad_users": 414504,
+  "orders": 136006,
+  "revenue": 14896876.700000009,
+  "paid_users": 29022,
+  "paid_non_trial_users": 19417,
+  "failed_orders": 53929,
+  "failed_amount": 17298218.400000032,
+  "appmetrica_filled": 0,
+  "top_device_users": 104880,
+  "top_ip_users": 51547,
+  "active_lite_subs": 9212,
+  "lite_subs": 63921,
+  "log_users": 787,
+  "traffic_limit_users": 305,
+  "time_limit_users": 377
+}
